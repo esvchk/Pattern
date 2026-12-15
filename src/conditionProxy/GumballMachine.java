@@ -54,6 +54,7 @@ public class GumballMachine extends UnicastRemoteObject implements GumballMachin
         }
     }
 
+
     void refill(int count){
        this.count += count;
         System.out.println("Loading new gumballs");
